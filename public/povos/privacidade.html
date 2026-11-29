@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Política de privacidade | Painel Povos da Floresta</title>
+    <meta name="description" content="Como o Painel Povos da Floresta acessa, usa, armazena e disponibiliza dados do Google Planilhas." />
+    <link rel="canonical" href="https://cauesystems.vercel.app/povos/privacidade" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <meta name="theme-color" content="#0F1411" />
+    <link rel="stylesheet" href="/povos/styles.css" />
+  </head>
+  <body>
+    <a class="skip-link" href="#conteudo">Pular para o conteúdo</a>
+
+    <header class="site-header">
+      <div class="wrap">
+        <a class="brand" href="/">CAUÊ<span>SYSTEMS</span></a>
+        <nav class="site-nav" aria-label="Painel Povos da Floresta">
+          <ul>
+            <li><a href="/povos/">Apresentação</a></li>
+            <li><a href="/povos/privacidade" aria-current="page">Política de privacidade</a></li>
+          </ul>
+        </nav>
+      </div>
+    </header>
+
+    <main id="conteudo" class="wrap">
+      <h1>Política de privacidade</h1>
+      <p class="lead">Painel Povos da Floresta, aplicativo privado para acompanhar instalações e repasses do projeto.</p>
+
+      <h2>Acesso aos dados do Google</h2>
+      <p>
+        O servidor do painel usa somente o escopo <code>spreadsheets.readonly</code> da API do Google Planilhas.
+        Esse escopo permite leitura. O aplicativo limita suas consultas às duas planilhas originais do projeto,
+        de onde lê registros de instalações e informações operacionais relacionadas, além de lançamentos e
+        informações de acompanhamento dos repasses.
+      </p>
+
+      <h2>Finalidade e acesso aos resultados</h2>
+      <p>
+        O painel usa os dados lidos exclusivamente para calcular indicadores e exibir os resultados e seus
+        detalhes aos usuários autenticados que já têm acesso ao painel. Os dados das planilhas e os resultados
+        ficam restritos ao painel privado.
+      </p>
+
+      <h2>Armazenamento</h2>
+      <p>
+        Os registros de origem permanecem no Google Planilhas. O servidor processa as leituras em memória
+        e mantém o resultado temporariamente em memória para atender às consultas do painel, sem gravar uma
+        cópia persistente das planilhas. A autorização para leitura fica no ambiente do servidor.
+      </p>
+
+      <h2>Páginas públicas</h2>
+      <p>
+        A apresentação e esta política são páginas informativas. Elas não consultam o Google Planilhas,
+        não exibem os registros do projeto e não solicitam login ou autorização do Google.
+      </p>
+
+      <h2>Contato</h2>
+      <p>Para dúvidas sobre esta política ou sobre o uso dos dados, escreva à Cauê Systems em <a href="mailto:cauesystems@gmail.com">cauesystems@gmail.com</a>.</p>
+    </main>
+
+    <footer class="site-footer">
+      <div class="wrap">
+        <p><a href="/">Site da Cauê Systems</a></p>
+      </div>
+    </footer>
+  </body>
+</html>
